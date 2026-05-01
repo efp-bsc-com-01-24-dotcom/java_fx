@@ -1,0 +1,17 @@
+# Ignore Maven build files
+target/
+*.jar
+*.war
+*.zip
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Dependencies
+.m2/
